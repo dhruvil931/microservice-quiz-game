@@ -1,0 +1,27 @@
+Microservices Steps
+
+- 2 microservices
+- add OpenFeign dependency
+- Make Client in main service
+- Main class annotation
+- Use client in services
+
+
+Service Registry
+
+- add dependency of Eureka Server
+- Properties, Main
+- add eureka client in microservices
+- Properties
+
+Multiple insances
+- maven section: click package and download jar file
+- run on cmd (java -jar JARNAME) and change previous service's port
+
+Load Balancer
+- Add loadbalancer dependency on main microservice
+- Edit Main microservice client file
+
+API Gateway
+- New project with Gateway, Eureka client, Actuators dependencies
+- Properties
